@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0
+
+- In dungeons and raids the icons and the tooltip also show gear with a bonus
+  against the creatures there: Undead in Stratholme, Demons, Beasts and so on.
+  The tooltip of the biome line names the kinds, the most common first. It has
+  a switch of its own in the settings.
+- Shields and off-hand items are offered as well.
+
 ## 0.1.1
 
 - Beside VuloForeverUI, which has the same biome line built in, VuloBiom now

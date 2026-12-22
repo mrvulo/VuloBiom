@@ -6,7 +6,8 @@ stand in and the gear that works there.
 - The biomes as a line under the minimap, each in its own colour
 - Your biome gear as icons: worn (green), in your bags (gold, click to put it
   on), worn before (blue, click to put it back)
-- Set bonuses that name a biome count too
+- In dungeons and raids also gear with a bonus against the creatures there
+- Set bonuses count too
 - Shift-drag moves it, `/vulobiom` opens the settings
 - English, German, French, Spanish, Portuguese (Brazil), Russian
 

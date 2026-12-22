@@ -12,8 +12,8 @@ It also compares the settings: a new biome setting over there has to be built
 in here (SAME) or be named as something only the suite has (SUITE_ONLY), and
 the defaults both have must be equal.
 
-Copied: BiomeData.lua, Biome.lua, BiomeBar.lua, the icon art, and out of the
-locale files the strings those three and Options.lua use.
+Copied: BiomeData.lua, CreatureData.lua, Biome.lua, BiomeBar.lua, the icon art, and out of the
+locale files the strings those and Options.lua use.
 """
 import os, re, sys
 
@@ -22,7 +22,7 @@ SRC = os.path.join(os.path.dirname(ROOT), "VuloForeverUI")
 LOCALES = ["deDE", "frFR", "esES", "ptBR", "ruRU"]
 NOTE = "-- COPY from VuloForeverUI (tools/sync.py). Change it there, not here.\n"
 
-SAME = {"biomeColor", "biomeGear", "biomeGearSize"}
+SAME = {"biomeColor", "biomeGear", "biomeGearSize", "biomeKinds"}
 SUITE_ONLY = {"biomeMode", "biomePosition", "biomeSize", "biomeOffsetX", "biomeOffsetY", "biomeScale",
               "biomeFont", "biomeOutline", "biomeShadow", "biomeShadowOffset", "biomeShadowColor"}
 
@@ -32,7 +32,7 @@ KEY = re.compile(r'L\["((?:[^"\\]|\\.)*)"\]')
 
 def build():
     out = {}
-    for f in ("BiomeData.lua", "Biome.lua", "BiomeBar.lua"):
+    for f in ("BiomeData.lua", "CreatureData.lua", "Biome.lua", "BiomeBar.lua"):
         out["Shared/" + f] = NOTE + read(f"{SRC}/Modules/Minimap/{f}")
     keys = []
     for text in [out["Shared/Biome.lua"], out["Shared/BiomeBar.lua"], read(f"{ROOT}/Options.lua")]:

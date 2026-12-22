@@ -35,6 +35,7 @@ ns.DEFAULTS = {
     textSize      = 12,
     biomeGear     = true,
     biomeGearSize = 20,
+    biomeKinds    = true,
     iconsAbove    = false,
 }
 

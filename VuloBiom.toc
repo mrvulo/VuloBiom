@@ -14,6 +14,7 @@ Core.lua
 Shared\Strings.lua
 Locales.lua
 Shared\BiomeData.lua
+Shared\CreatureData.lua
 Shared\Biome.lua
 Shared\BiomeBar.lua
 Display.lua
