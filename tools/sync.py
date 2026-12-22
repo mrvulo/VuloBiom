@@ -6,7 +6,7 @@ VuloForeverUI is where it is written: fix a biome bug there, then run
     python3 tools/sync.py            # copy
     python3 tools/sync.py --check    # only say whether the copies are current
 
-Copied: BiomeData.lua, Biome.lua, BiomeBar.lua, the icon mask, and out of the
+Copied: BiomeData.lua, Biome.lua, BiomeBar.lua, the icon art, and out of the
 locale files the strings those three and Options.lua use.
 """
 import os, re, sys
@@ -48,7 +48,8 @@ def build():
 def main():
     check, stale = "--check" in sys.argv, []
     files = {k: v.encode("utf8") for k, v in build().items()}
-    files["Media/Masks/csquare_mask.tga"] = open(f"{SRC}/Media/Masks/csquare_mask.tga", "rb").read()
+    for m in ("iconring.tga", "iconmask.tga"):
+        files["Media/Masks/" + m] = open(f"{SRC}/Media/Masks/{m}", "rb").read()
     for rel, data in files.items():
         path = os.path.join(ROOT, rel)
         if os.path.exists(path) and open(path, "rb").read() == data:
