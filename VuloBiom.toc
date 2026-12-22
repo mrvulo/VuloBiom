@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: |cff9b6cffVuloBiom|r
+## Notes: Shows the biomes you stand in and the gear that works there
+## Notes-deDE: Zeigt die Biome, in denen du stehst, und die Ausrüstung, die dort wirkt
+## Author: Vulo
+## Category: VuloUI
+## Version: 0.1.0
+## SavedVariables: VuloBiomDB
+## SavedVariablesPerCharacter: VuloBiomCharDB
+## IconTexture: Interface\Icons\INV_Misc_Map_01
+
+Core.lua
+Shared\Strings.lua
+Locales.lua
+Shared\BiomeData.lua
+Shared\Biome.lua
+Shared\BiomeBar.lua
+Display.lua
+Options.lua

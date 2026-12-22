@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Copy the biome code from VuloForeverUI into Shared/.
+
+VuloForeverUI is where it is written: fix a biome bug there, then run
+
+    python3 tools/sync.py            # copy
+    python3 tools/sync.py --check    # only say whether the copies are current
+
+Copied: BiomeData.lua, Biome.lua, BiomeBar.lua, the icon mask, and out of the
+locale files the strings those three and Options.lua use.
+"""
+import os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(os.path.dirname(ROOT), "VuloForeverUI")
+LOCALES = ["deDE", "frFR", "esES", "ptBR", "ruRU"]
+NOTE = "-- COPY from VuloForeverUI (tools/sync.py). Change it there, not here.\n"
+
+read = lambda p: open(p, encoding="utf8").read()
+KEY = re.compile(r'L\["((?:[^"\\]|\\.)*)"\]')
+
+
+def build():
+    out = {}
+    for f in ("BiomeData.lua", "Biome.lua", "BiomeBar.lua"):
+        out["Shared/" + f] = NOTE + read(f"{SRC}/Modules/Minimap/{f}")
+    keys = []
+    for text in [out["Shared/Biome.lua"], out["Shared/BiomeBar.lua"], read(f"{ROOT}/Options.lua")]:
+        for k in KEY.findall(text):
+            if k not in keys:
+                keys.append(k)
+    own = read(f"{ROOT}/Locales.lua")
+    parts = [NOTE, "local _, ns = ...\n"]
+    for code in LOCALES:
+        table = dict(re.findall(r'^\s*\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)",', read(f"{SRC}/Locales/{code}.lua"), re.M))
+        parts.append(f'\nns.AddStrings("{code}", {{\n')
+        for k in keys:
+            if f'["{k}"]' in own:
+                continue
+            if k not in table:
+                sys.exit(f"{code}: no translation for {k!r}")
+            parts.append(f'    ["{k}"] = "{table[k]}",\n')
+        parts.append("})\n")
+    out["Shared/Strings.lua"] = "".join(parts)
+    return out
+
+
+def main():
+    check, stale = "--check" in sys.argv, []
+    files = {k: v.encode("utf8") for k, v in build().items()}
+    files["Media/Masks/csquare_mask.tga"] = open(f"{SRC}/Media/Masks/csquare_mask.tga", "rb").read()
+    for rel, data in files.items():
+        path = os.path.join(ROOT, rel)
+        if os.path.exists(path) and open(path, "rb").read() == data:
+            continue
+        stale.append(rel)
+        if not check:
+            open(path, "wb").write(data)
+    print(("stale: " if check else "written: ") + ", ".join(stale) if stale else "up to date")
+    sys.exit(1 if check and stale else 0)
+
+
+if __name__ == "__main__":
+    main()
