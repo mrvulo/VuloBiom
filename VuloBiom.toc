@@ -8,6 +8,7 @@
 ## SavedVariables: VuloBiomDB
 ## SavedVariablesPerCharacter: VuloBiomCharDB
 ## IconTexture: Interface\AddOns\VuloBiom\Media\Icons\vulobiom
+## X-Curse-Project-ID: 1894486
 
 Core.lua
 Shared\Strings.lua
