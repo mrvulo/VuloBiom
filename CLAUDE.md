@@ -6,7 +6,9 @@ Repo-Wurzelordner ist der Addon-Ordner. Antworten auf Deutsch, kurz.
 
 - **`Shared/` nie von Hand ändern.** Das sind Kopien aus
   `../VuloForeverUI/Modules/Minimap/` (`BiomeData`, `Biome`, `BiomeBar`) und
-  dessen Sprachdateien. Dort ändern, dann `python3 tools/sync.py`.
+  dessen Sprachdateien. Dort ändern und committen: der Hook
+  `tools/hooks/post-commit` dort kopiert, prüft und committet hier von selbst
+  (von Hand: `python3 tools/sync.py`).
 - Eigenes: `Core.lua` (Wirt für die Kopien, Einstellungen), `Display.lua`
   (Zeile, Verschieben), `Options.lua` (Einstellungsseite des Spiels),
   `Locales.lua` (nur eigene Texte, alle fünf Sprachen).
