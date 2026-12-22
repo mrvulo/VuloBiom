@@ -40,6 +40,10 @@ end
 
 SLASH_VULOBIOM1 = "/vulobiom"
 SlashCmdList.VULOBIOM = function()
+    if ns.Resting() then
+        ns:Print(L["VuloForeverUI shows the biomes, so VuloBiom does nothing. Settings: /vfui, Minimap, Biome"])
+        return
+    end
     if InCombatLockdown() then
         ns:Print(L["Not possible in a fight."])
         return

@@ -14,5 +14,5 @@ The game has no biome function for addons. The biomes come from the game's own
 data: a zone or subzone belongs to an area group, and a gear effect asks for
 that group.
 
-VuloForeverUI contains the same feature. With both installed, VuloBiom shows
-the biomes and VuloForeverUI leaves its own line out.
+VuloForeverUI contains the same feature. With both installed, VuloForeverUI
+shows the biomes and VuloBiom does nothing.

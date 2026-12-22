@@ -3,6 +3,7 @@
 local _, ns = ...
 
 ns.AddStrings("deDE", {
+    ["VuloForeverUI shows the biomes, so VuloBiom does nothing. Settings: /vfui, Minimap, Biome"] = "VuloForeverUI zeigt die Biome, darum macht VuloBiom nichts. Einstellungen: /vfui, Minimap, Biom",
     ["Show the biome line"] = "Biom-Zeile zeigen",
     ["Text size"] = "Textgröße",
     ["Icons above the line"] = "Symbole über der Zeile",
@@ -13,6 +14,7 @@ ns.AddStrings("deDE", {
 })
 
 ns.AddStrings("frFR", {
+    ["VuloForeverUI shows the biomes, so VuloBiom does nothing. Settings: /vfui, Minimap, Biome"] = "VuloForeverUI affiche les biomes, VuloBiom ne fait donc rien. Réglages : /vfui, Minicarte, Biome",
     ["Show the biome line"] = "Afficher la ligne des biomes",
     ["Text size"] = "Taille du texte",
     ["Icons above the line"] = "Icônes au-dessus de la ligne",
@@ -23,6 +25,7 @@ ns.AddStrings("frFR", {
 })
 
 ns.AddStrings("esES", {
+    ["VuloForeverUI shows the biomes, so VuloBiom does nothing. Settings: /vfui, Minimap, Biome"] = "VuloForeverUI muestra los biomas, así que VuloBiom no hace nada. Ajustes: /vfui, Minimapa, Bioma",
     ["Show the biome line"] = "Mostrar la línea de biomas",
     ["Text size"] = "Tamaño del texto",
     ["Icons above the line"] = "Iconos encima de la línea",
@@ -33,6 +36,7 @@ ns.AddStrings("esES", {
 })
 
 ns.AddStrings("ptBR", {
+    ["VuloForeverUI shows the biomes, so VuloBiom does nothing. Settings: /vfui, Minimap, Biome"] = "O VuloForeverUI mostra os biomas, então o VuloBiom não faz nada. Opções: /vfui, Minimapa, Bioma",
     ["Show the biome line"] = "Mostrar a linha de biomas",
     ["Text size"] = "Tamanho do texto",
     ["Icons above the line"] = "Ícones acima da linha",
@@ -43,6 +47,7 @@ ns.AddStrings("ptBR", {
 })
 
 ns.AddStrings("ruRU", {
+    ["VuloForeverUI shows the biomes, so VuloBiom does nothing. Settings: /vfui, Minimap, Biome"] = "Биомы показывает VuloForeverUI, поэтому VuloBiom ничего не делает. Настройки: /vfui, Миникарта, Биом",
     ["Show the biome line"] = "Показывать строку биомов",
     ["Text size"] = "Размер текста",
     ["Icons above the line"] = "Значки над строкой",

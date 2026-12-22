@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Beside VuloForeverUI, which has the same biome line built in, VuloBiom now
+  does nothing, so the line never appears twice.
+
 ## 0.1.0
 
 First version.

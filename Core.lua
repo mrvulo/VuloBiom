@@ -101,10 +101,19 @@ mod:RegisterEvent("ADDON_LOADED", function(_, name)
         if type(VuloBiomDB[key]) ~= type(value) then VuloBiomDB[key] = value end
     end
     mod.db = VuloBiomDB
-    ns.Options.Register()
 end)
 
+-- VuloForeverUI has the same biome line built in and always comes first: beside
+-- it nothing of ours is built. The one exception is its version 0.34.1, which
+-- steps aside for us (BiomeElsewhere) -- both waiting would leave no line at all.
+function ns.Resting()
+    local suite = type(VuloForeverUI) == "table" and VuloForeverUI.MM
+    return type(suite) == "table" and suite.Biome ~= nil and suite.BiomeElsewhere == nil
+end
+
 mod:RegisterEvent("PLAYER_LOGIN", function()
+    if ns.Resting() then return end
+    ns.Options.Register()
     -- Beside VuloForeverUI its riding trinket and fishing outfit borrow slots;
     -- the icon row asks it which, so it leaves those alone.
     ns.QoL = type(VuloForeverUI) == "table" and VuloForeverUI.QoL or nil

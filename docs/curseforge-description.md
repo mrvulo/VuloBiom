@@ -24,4 +24,4 @@ Nothing is ever swapped without your click, and nothing in combat. Gold means "w
 - Set bonuses that name a biome count too.
 - Languages: English, German, French, Spanish, Portuguese (Brazil), Russian.
 - The biomes come from the game's own data files, not from a hand-made zone list. The game has no biome function for addons, so a patch that changes zones needs an update here.
-- The same feature is part of VuloForeverUI. You only need one of them; with both installed VuloBiom shows the biomes.
+- The same feature is part of VuloForeverUI. You only need one of them; with both installed VuloForeverUI shows the biomes and VuloBiom does nothing.
