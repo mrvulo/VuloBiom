@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3.0
+
+- Gear that is stronger by day or at night is offered at the right time, on its
+  own when night falls or the day begins. The tooltip of the biome line says
+  which it is.
+- The biomes are right in front of dungeon doors. Places such as the ruins
+  outside Zul'Gurub or Stratholme were taken for the dungeon of the same name,
+  so gear was marked as working that did not.
+- The Barrow Deeps are Haunted only in the room that is.
+- Dungeons, raids and battlegrounds are known by their map, whatever the game
+  calls the place inside.
+- A shield and the Defias Enforcer's Garb set, both stronger in swamps, were
+  missing.
+- Standing still now costs nothing: the line looks again when the game reports
+  a new place, not every second.
+
 ## 0.2.0
 
 - In dungeons and raids the icons and the tooltip also show gear with a bonus

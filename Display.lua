@@ -12,9 +12,9 @@ local Display = {}
 ns.Display = Display
 
 local HOME_X, HOME_Y = 0, -22
-local INTERVAL = 1
+local LATER = 1
 
-local box, ticker
+local box, waiting
 
 local function db() return MM.mod.db end
 
@@ -51,6 +51,30 @@ local function update()
     box.text:SetText(text or "")
     box:SetSize(math.max(box.text:GetStringWidth(), 16), math.max(box.text:GetStringHeight(), 10))
     MM.BiomeBar.Note(text)
+end
+
+-- Looks again when the client says the place changed. The name can follow the
+-- event, and after a login it takes seconds, so once more a moment later, and on
+-- until there is one. Standing still costs nothing.
+local function again()
+    waiting = nil
+    if not (box and box:IsShown()) then return end
+    update()
+    if (GetRealZoneText() or "") == "" then waiting = C_Timer.NewTimer(LATER, again) end
+end
+
+local function moved()
+    if not (box and db().show) then return end
+    ns.NextFrame(update)
+    if waiting then waiting:Cancel() end
+    waiting = C_Timer.NewTimer(LATER, again)
+end
+
+function Display.Enable()
+    for _, event in ipairs({ "ZONE_CHANGED", "ZONE_CHANGED_INDOORS", "ZONE_CHANGED_NEW_AREA",
+                             "PLAYER_ENTERING_WORLD", "UI_SCALE_CHANGED", "DISPLAY_SIZE_CHANGED" }) do
+        MM.mod:RegisterEvent(event, moved)
+    end
 end
 
 local function create()
@@ -92,7 +116,7 @@ function Display.Apply()
     -- the two names the shared icon row asks for
     d.biomeMode, d.biomePosition = "edge", d.iconsAbove and "TOP" or "BOTTOM"
     if not d.show then
-        if ticker then ticker:Cancel(); ticker = nil end
+        if waiting then waiting:Cancel(); waiting = nil end
         if box then box:Hide() end
         MM.BiomeBar.Refresh(true)
         return
@@ -102,6 +126,6 @@ function Display.Apply()
     if not box.moving then place() end
     box:Show()
     update()
-    if not ticker then ticker = C_Timer.NewTicker(INTERVAL, update) end
+    moved()
     MM.BiomeBar.Refresh(true)
 end

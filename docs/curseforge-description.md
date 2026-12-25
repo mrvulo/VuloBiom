@@ -22,6 +22,10 @@ Nothing is ever swapped without your click, and nothing in combat. Gold means "w
 
 Some gear is stronger against Undead, Demons, Beasts or Dragonkin. Inside an instance the same icons show what helps against the creatures there, and the tooltip names their kinds, the most common first. The list covers the classic dungeons and raids and the new ones of Forever.
 
+## By day and at night
+
+A few pieces are stronger at night or during the day. Their icon appears when the time comes, wherever you are.
+
 ## Good to know
 
 - **Move it:** hold Shift and drag. **Settings:** `/vulobiom`

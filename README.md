@@ -7,6 +7,7 @@ stand in and the gear that works there.
 - Your biome gear as icons: worn (green), in your bags (gold, click to put it
   on), worn before (blue, click to put it back)
 - In dungeons and raids also gear with a bonus against the creatures there
+- Gear that is stronger by day or at night, at the right time
 - Set bonuses count too
 - Shift-drag moves it, `/vulobiom` opens the settings
 - English, German, French, Spanish, Portuguese (Brazil), Russian

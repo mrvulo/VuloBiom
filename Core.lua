@@ -120,5 +120,6 @@ mod:RegisterEvent("PLAYER_LOGIN", function()
     ns.QoL = type(VuloForeverUI) == "table" and VuloForeverUI.QoL or nil
     mod.active = true
     MM.BiomeBar.Enable(mod)
+    ns.Display.Enable()
     ns.Display.Apply()
 end)
