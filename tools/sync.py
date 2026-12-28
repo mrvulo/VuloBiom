@@ -22,7 +22,7 @@ SRC = os.path.join(os.path.dirname(ROOT), "VuloForeverUI")
 LOCALES = ["deDE", "frFR", "esES", "ptBR", "ruRU"]
 NOTE = "-- COPY from VuloForeverUI (tools/sync.py). Change it there, not here.\n"
 
-SAME = {"biomeColor", "biomeLook", "biomeGear", "biomeGearSize", "biomeKinds"}
+SAME = {"biomeColor", "biomeLook", "biomeCaption", "biomeTarget", "biomeGear", "biomeGearSize", "biomeKinds"}
 SUITE_ONLY = {"biomeMode", "biomePosition", "biomeSize", "biomeOffsetX", "biomeOffsetY", "biomeScale",
               "biomeFont", "biomeOutline", "biomeShadow", "biomeShadowOffset", "biomeShadowColor"}
 

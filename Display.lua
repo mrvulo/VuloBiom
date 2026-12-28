@@ -48,9 +48,9 @@ end
 
 local function update()
     local d = db()
-    local text = MM.Biome.Text(d.biomeColor, d.biomeLook, d.textSize, ns:Pixel(box, 1))
+    local text = MM.Biome.Text(d.biomeColor, d.biomeLook, d.textSize, ns:Pixel(box, 1), d.biomeCaption)
     box.text:SetText(text or "")
-    box:SetSize(math.max(box.text:GetStringWidth(), 16), math.max(box.text:GetStringHeight(), box.least))
+    box:SetSize(math.max(box.text:GetStringWidth() + (box.targetWidth or 0), 16), math.max(box.text:GetStringHeight(), box.least))
     MM.BiomeBar.Note(text)
 end
 
@@ -127,7 +127,8 @@ function Display.Apply()
     local symbol = MM.Biome.SymbolSize(d.biomeLook, d.textSize)
     box.least = symbol > 0 and symbol or 10
     box.text:ClearAllPoints()
-    box.text:SetPoint(symbol > 0 and "CENTER" or "TOP")
+    MM.Biome.SetUpTarget(box, d.biomeTarget)
+    box.text:SetPoint(box.targetWidth and "LEFT" or symbol > 0 and "CENTER" or "TOP")
     if not box.moving then place() end
     box:Show()
     update()

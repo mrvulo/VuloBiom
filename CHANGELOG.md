@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- "Show the target's kind" adds what kind of creature your target is beside the
+  biomes, such as Undead or Beast, in the open world and in dungeons.
+- "Write Biome in front" puts the word before the line.
+
 ## 0.4.0
 
 - The biome line can show a round symbol for each biome: a little landscape in a

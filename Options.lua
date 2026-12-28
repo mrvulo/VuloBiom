@@ -39,6 +39,9 @@ function Options.Register()
         L["Each biome in its own colour: green forest, blue snow, sandy desert, gold cities."])
     Settings.CreateDropdown(category, row("biomeLook", L["Biomes as"]), looks,
         L["Short names are one word each: Forest, Snow, City. Symbols are small round pictures, one per biome; hover over the line for their names."])
+    Settings.CreateCheckbox(category, row("biomeTarget", L["Show the target's kind"]),
+        L["Beside the biomes: what kind of creature your target is, such as Undead or Beast."])
+    Settings.CreateCheckbox(category, row("biomeCaption", L["Write Biome in front"]))
     slider("textSize", L["Text size"], 8, 24)
     Settings.CreateCheckbox(category, row("biomeGear", L["Show biome gear as icons"]),
         L["Green edge: you wear it and it works here.\nGold edge: in your bags and would work here; a click puts it on.\nBlue edge: what you wore before; a click puts it back.\n\nNothing is swapped without your click, and nothing can be swapped in a fight."])
