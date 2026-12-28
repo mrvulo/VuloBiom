@@ -1,10 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.4.0
 
-- A new setting, "Biomes as": full names as before, short names of one word
-  each (Forest, Snow, City), round symbols together with either of them, or
-  only symbols. The tooltip of the line names every symbol.
+- The biome line can show a round symbol for each biome: a little landscape in a
+  golden ring, such as firs, a snowy tree, a crystal cave or a castle.
+- A new setting, "Biomes as": full names as before, short names of one word each
+  (Forest, Snow, City), symbols together with either of them, or only symbols.
+  The tooltip of the line names every symbol.
+- The symbols are new files: restart the game completely once after the update,
+  a /reload does not show them.
 
 ## 0.3.0
 
