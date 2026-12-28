@@ -4,7 +4,7 @@
 ## Notes-deDE: Zeigt die Biome, in denen du stehst, und die Ausrüstung, die dort wirkt
 ## Author: Vulo
 ## Category: VuloUI
-## Version: 0.4.0
+## Version: 0.5.0
 ## SavedVariables: VuloBiomDB
 ## SavedVariablesPerCharacter: VuloBiomCharDB
 ## IconTexture: Interface\AddOns\VuloBiom\Media\Icons\vulobiom
