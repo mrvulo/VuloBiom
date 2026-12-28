@@ -22,7 +22,7 @@ SRC = os.path.join(os.path.dirname(ROOT), "VuloForeverUI")
 LOCALES = ["deDE", "frFR", "esES", "ptBR", "ruRU"]
 NOTE = "-- COPY from VuloForeverUI (tools/sync.py). Change it there, not here.\n"
 
-SAME = {"biomeColor", "biomeGear", "biomeGearSize", "biomeKinds"}
+SAME = {"biomeColor", "biomeLook", "biomeGear", "biomeGearSize", "biomeKinds"}
 SUITE_ONLY = {"biomeMode", "biomePosition", "biomeSize", "biomeOffsetX", "biomeOffsetY", "biomeScale",
               "biomeFont", "biomeOutline", "biomeShadow", "biomeShadowOffset", "biomeShadowColor"}
 
@@ -69,7 +69,7 @@ def settings():
 def main():
     check, stale = "--check" in sys.argv, []
     files = {k: v.encode("utf8") for k, v in build().items()}
-    for m in ("iconring.tga", "iconmask.tga"):
+    for m in ("iconring.tga", "iconmask.tga", "biomes32.tga", "biomes64.tga"):
         files["Media/Masks/" + m] = open(f"{SRC}/Media/Masks/{m}", "rb").read()
     for rel, data in files.items():
         path = os.path.join(ROOT, rel)

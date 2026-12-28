@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- A new setting, "Biomes as": full names as before, short names of one word
+  each (Forest, Snow, City), round symbols together with either of them, or
+  only symbols. The tooltip of the line names every symbol.
+
 ## 0.3.0
 
 - Gear that is stronger by day or at night is offered at the right time, on its

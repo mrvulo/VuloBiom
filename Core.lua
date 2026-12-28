@@ -32,6 +32,7 @@ end })
 ns.DEFAULTS = {
     show          = true,
     biomeColor    = true,
+    biomeLook     = "names",
     textSize      = 12,
     biomeGear     = true,
     biomeGearSize = 20,

@@ -20,6 +20,16 @@ local function slider(key, name, from, to)
     Settings.CreateSlider(category, row(key, name), options)
 end
 
+local function looks()
+    local values = Settings.CreateControlTextContainer()
+    values:Add("names", L["Full names"])
+    values:Add("short", L["Short names"])
+    values:Add("symbolsNames", L["Symbols and full names"])
+    values:Add("symbolsShort", L["Symbols and short names"])
+    values:Add("symbols", L["Only symbols"])
+    return values:GetData()
+end
+
 function Options.Register()
     local layout
     category, layout = Settings.RegisterVerticalLayoutCategory("VuloBiom")
@@ -27,6 +37,8 @@ function Options.Register()
     Settings.CreateCheckbox(category, row("show", L["Show the biome line"]))
     Settings.CreateCheckbox(category, row("biomeColor", L["Colour each biome"]),
         L["Each biome in its own colour: green forest, blue snow, sandy desert, gold cities."])
+    Settings.CreateDropdown(category, row("biomeLook", L["Biomes as"]), looks,
+        L["Short names are one word each: Forest, Snow, City. Symbols are small round pictures, one per biome; hover over the line for their names."])
     slider("textSize", L["Text size"], 8, 24)
     Settings.CreateCheckbox(category, row("biomeGear", L["Show biome gear as icons"]),
         L["Green edge: you wear it and it works here.\nGold edge: in your bags and would work here; a click puts it on.\nBlue edge: what you wore before; a click puts it back.\n\nNothing is swapped without your click, and nothing can be swapped in a fight."])

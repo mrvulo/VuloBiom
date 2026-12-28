@@ -47,9 +47,10 @@ function Display.ResetPlace()
 end
 
 local function update()
-    local text = MM.Biome.Text(db().biomeColor)
+    local d = db()
+    local text = MM.Biome.Text(d.biomeColor, d.biomeLook, d.textSize, ns:Pixel(box, 1))
     box.text:SetText(text or "")
-    box:SetSize(math.max(box.text:GetStringWidth(), 16), math.max(box.text:GetStringHeight(), 10))
+    box:SetSize(math.max(box.text:GetStringWidth(), 16), math.max(box.text:GetStringHeight(), box.least))
     MM.BiomeBar.Note(text)
 end
 
@@ -86,7 +87,6 @@ local function create()
     box:EnableMouse(true)
     box:RegisterForDrag("LeftButton")
     box.text = box:CreateFontString(nil, "OVERLAY")
-    box.text:SetPoint("TOP")
     box:SetScript("OnDragStart", function(self)
         if not IsShiftKeyDown() then return end
         GameTooltip:Hide()
@@ -123,6 +123,11 @@ function Display.Apply()
     end
     if not box then create() end
     box.text:SetFont(STANDARD_TEXT_FONT, d.textSize, "OUTLINE")
+    -- the symbols stand taller than the letters: room for them above and below
+    local symbol = MM.Biome.SymbolSize(d.biomeLook, d.textSize)
+    box.least = symbol > 0 and symbol or 10
+    box.text:ClearAllPoints()
+    box.text:SetPoint(symbol > 0 and "CENTER" or "TOP")
     if not box.moving then place() end
     box:Show()
     update()
