@@ -64,6 +64,12 @@ end)
 
 function ns.NextFrame(fn) C_Timer.After(0, fn) end
 
+-- Whether a value may be read: inside an instance some are secret.
+function ns.CanRead(v)
+    if not (issecretvalue and issecretvalue(v)) then return true end
+    return canaccessvalue and canaccessvalue(v) or false
+end
+
 function ns:Print(text) print("|cff9b6cffVuloBiom|r: " .. text) end
 
 function ns.CarriedBags()

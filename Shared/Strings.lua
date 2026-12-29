@@ -63,7 +63,7 @@ ns.AddStrings("deDE", {
     ["Show biome gear as icons"] = "Biom-Ausrüstung als Symbole zeigen",
     ["Green edge: you wear it and it works here.\nGold edge: in your bags and would work here; a click puts it on.\nBlue edge: what you wore before; a click puts it back.\n\nNothing is swapped without your click, and nothing can be swapped in a fight."] = "Grüner Rand: Du trägst es und es wirkt hier.\nGoldener Rand: Es liegt in deinen Taschen und würde hier wirken; ein Klick legt es an.\nBlauer Rand: was du vorher getragen hast; ein Klick legt es wieder an.\n\nOhne deinen Klick wird nichts getauscht, und im Kampf geht es nicht.",
     ["Gear against the creatures here"] = "Ausrüstung gegen die Gegner hier",
-    ["In dungeons and raids also counts gear with a bonus against the kinds of creatures there, such as Undead in Stratholme."] = "Zählt in Dungeons und Schlachtzügen auch Ausrüstung mit, die einen Bonus gegen die Gegnerarten dort hat, etwa Untote in Stratholme.",
+    ["Also counts gear with a bonus against a kind of creature: in dungeons and raids the kinds found there, such as Undead in Stratholme, and out in the world the kind of the enemy you targeted last, such as a Demon."] = "Zählt auch Ausrüstung mit Bonus gegen eine Kreaturenart mit: in Dungeons und Schlachtzügen gegen die Arten dort, etwa Untote in Stratholme, und draußen in der Welt gegen die Art des Gegners, den du zuletzt anvisiert hast, etwa einen Dämon.",
     ["Icon size"] = "Symbolgröße",
 })
 
@@ -129,7 +129,7 @@ ns.AddStrings("frFR", {
     ["Show biome gear as icons"] = "Afficher l'équipement de biome en icônes",
     ["Green edge: you wear it and it works here.\nGold edge: in your bags and would work here; a click puts it on.\nBlue edge: what you wore before; a click puts it back.\n\nNothing is swapped without your click, and nothing can be swapped in a fight."] = "Bord vert : vous le portez et il agit ici.\nBord doré : dans vos sacs, il agirait ici ; un clic l'équipe.\nBord bleu : ce que vous portiez avant ; un clic le remet.\n\nRien n'est échangé sans votre clic, et rien ne peut l'être en combat.",
     ["Gear against the creatures here"] = "Équipement contre les créatures ici",
-    ["In dungeons and raids also counts gear with a bonus against the kinds of creatures there, such as Undead in Stratholme."] = "Dans les donjons et les raids, compte aussi l'équipement avec un bonus contre les types de créatures présents, comme les morts-vivants à Stratholme.",
+    ["Also counts gear with a bonus against a kind of creature: in dungeons and raids the kinds found there, such as Undead in Stratholme, and out in the world the kind of the enemy you targeted last, such as a Demon."] = "Compte aussi l'équipement avec un bonus contre un type de créature : dans les donjons et les raids, les types présents, comme les morts-vivants à Stratholme, et dans le monde extérieur, le type du dernier ennemi ciblé, comme un démon.",
     ["Icon size"] = "Taille des icônes",
 })
 
@@ -195,7 +195,7 @@ ns.AddStrings("esES", {
     ["Show biome gear as icons"] = "Mostrar el equipo de bioma como iconos",
     ["Green edge: you wear it and it works here.\nGold edge: in your bags and would work here; a click puts it on.\nBlue edge: what you wore before; a click puts it back.\n\nNothing is swapped without your click, and nothing can be swapped in a fight."] = "Borde verde: lo llevas puesto y funciona aquí.\nBorde dorado: está en tus bolsas y funcionaría aquí; un clic lo equipa.\nBorde azul: lo que llevabas antes; un clic lo devuelve.\n\nNada se cambia sin tu clic, y en combate no es posible.",
     ["Gear against the creatures here"] = "Equipo contra las criaturas de aquí",
-    ["In dungeons and raids also counts gear with a bonus against the kinds of creatures there, such as Undead in Stratholme."] = "En mazmorras y bandas cuenta también el equipo con bonificación contra los tipos de criatura del lugar, como los no-muertos en Stratholme.",
+    ["Also counts gear with a bonus against a kind of creature: in dungeons and raids the kinds found there, such as Undead in Stratholme, and out in the world the kind of the enemy you targeted last, such as a Demon."] = "Cuenta también el equipo con bonificación contra un tipo de criatura: en mazmorras y bandas, los tipos del lugar, como los no-muertos en Stratholme, y en el mundo exterior, el tipo del último enemigo que seleccionaste, como un demonio.",
     ["Icon size"] = "Tamaño de los iconos",
 })
 
@@ -261,7 +261,7 @@ ns.AddStrings("ptBR", {
     ["Show biome gear as icons"] = "Mostrar equipamento de bioma como ícones",
     ["Green edge: you wear it and it works here.\nGold edge: in your bags and would work here; a click puts it on.\nBlue edge: what you wore before; a click puts it back.\n\nNothing is swapped without your click, and nothing can be swapped in a fight."] = "Borda verde: você está usando e funciona aqui.\nBorda dourada: está nas suas bolsas e funcionaria aqui; um clique equipa.\nBorda azul: o que você usava antes; um clique coloca de volta.\n\nNada é trocado sem o seu clique, e em combate não é possível.",
     ["Gear against the creatures here"] = "Equipamento contra as criaturas daqui",
-    ["In dungeons and raids also counts gear with a bonus against the kinds of creatures there, such as Undead in Stratholme."] = "Em masmorras e raides, conta também o equipamento com bônus contra os tipos de criatura do lugar, como mortos-vivos em Stratholme.",
+    ["Also counts gear with a bonus against a kind of creature: in dungeons and raids the kinds found there, such as Undead in Stratholme, and out in the world the kind of the enemy you targeted last, such as a Demon."] = "Conta também o equipamento com bônus contra um tipo de criatura: em masmorras e raides, os tipos do lugar, como mortos-vivos em Stratholme, e no mundo aberto, o tipo do último inimigo que você selecionou, como um demônio.",
     ["Icon size"] = "Tamanho dos ícones",
 })
 
@@ -327,6 +327,6 @@ ns.AddStrings("ruRU", {
     ["Show biome gear as icons"] = "Показывать снаряжение биомов значками",
     ["Green edge: you wear it and it works here.\nGold edge: in your bags and would work here; a click puts it on.\nBlue edge: what you wore before; a click puts it back.\n\nNothing is swapped without your click, and nothing can be swapped in a fight."] = "Зелёная рамка: предмет надет и действует здесь.\nЗолотая рамка: лежит в сумках и действовал бы здесь; щелчок наденет его.\nСиняя рамка: то, что было надето раньше; щелчок вернёт его.\n\nБез вашего щелчка ничего не меняется, а в бою это невозможно.",
     ["Gear against the creatures here"] = "Снаряжение против здешних существ",
-    ["In dungeons and raids also counts gear with a bonus against the kinds of creatures there, such as Undead in Stratholme."] = "В подземельях и рейдах учитывает и снаряжение с бонусом против обитающих там видов существ, например нежити в Стратхольме.",
+    ["Also counts gear with a bonus against a kind of creature: in dungeons and raids the kinds found there, such as Undead in Stratholme, and out in the world the kind of the enemy you targeted last, such as a Demon."] = "Учитывает и снаряжение с бонусом против вида существ: в подземельях и рейдах — против обитающих там видов, например нежити в Стратхольме, а в открытом мире — против вида последнего врага, взятого в цель, например демона.",
     ["Icon size"] = "Размер значков",
 })

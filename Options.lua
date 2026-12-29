@@ -46,7 +46,7 @@ function Options.Register()
     Settings.CreateCheckbox(category, row("biomeGear", L["Show biome gear as icons"]),
         L["Green edge: you wear it and it works here.\nGold edge: in your bags and would work here; a click puts it on.\nBlue edge: what you wore before; a click puts it back.\n\nNothing is swapped without your click, and nothing can be swapped in a fight."])
     Settings.CreateCheckbox(category, row("biomeKinds", L["Gear against the creatures here"]),
-        L["In dungeons and raids also counts gear with a bonus against the kinds of creatures there, such as Undead in Stratholme."])
+        L["Also counts gear with a bonus against a kind of creature: in dungeons and raids the kinds found there, such as Undead in Stratholme, and out in the world the kind of the enemy you targeted last, such as a Demon."])
     slider("biomeGearSize", L["Icon size"], 14, 36)
     Settings.CreateCheckbox(category, row("iconsAbove", L["Icons above the line"]))
     layout:AddInitializer(CreateSettingsButtonInitializer(L["Position"], L["Back to the minimap"],
